@@ -1,4 +1,4 @@
 # Python naming conventions
 
-![Python Naming Conventions](/images/python-naming.png)
+[[/images/python-naming.png|Python naming conventions]]
 
